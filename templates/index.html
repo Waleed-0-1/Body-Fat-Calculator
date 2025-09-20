@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELLO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>WELCOME TO BODYFAT CALCULATOR</h1>
+    
+<form method="POST">
+    <label id="one">weight</label> <br> 
+    <input type="number" name="weight" placeholder="weight in kgs" required><br> <br>
+    <label id="one">height</label> <br>
+    <input type="number" name="height" placeholder="height in cm" required><br><br>
+    <label id="one">age</label> <br>
+    <input type="number" name="age" placeholder="age" required><br><br>
+    <label for="gender">Gender:</label> <br>
+    <select id="one" name="gender"><br><br>
+      <option value="1">Male</option><br>
+      <option value="0">Female</option><br>
+    </select>
+    <br>
+    <button type="submit"> Calculate</button>
+<br>
+    <style>
+     label{
+         display: inline-block;
+         border-color: black;
+         border-style: solid;
+         padding-bottom: 5px;
+         padding-top: 5px;
+         padding-left: 5px;
+         padding-right: 5px ;
+         border-radius: 30px;
+         margin-bottom: 10px;    
+     }
+    </style>
+</form>
+<br>
+{% if bodyfat %}
+    <h2>Your Body Fat % = {{ bodyfat }}</h2>
+    <form method="GET" action="{{ url_for('bodyfat') }}">
+        <button type="submit">Clear Result</button>
+    </form>
+{% endif %}
+
+</body>
+</html>

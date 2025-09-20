@@ -1,0 +1,29 @@
+h1{
+  background-color: bisque;
+  text-align: center;
+  border-radius: 30px;
+}
+body{
+background-color: whitesmoke;
+background-image: url("https://images.pexels.com/photos/3968175/pexels-photo-3968175.jpeg");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+}
+#img1{
+padding-left: 350px;
+}
+button{
+  margin-left: 550px;
+  margin-top: 200px;
+  background-color: beige;
+  block-size: 50px;
+  border-radius: 30px;
+  text-decoration-color: aliceblue;
+}
+#one{
+  background-color: lightblue;
+  text-align: center;
+  font-size: medium;
+}
